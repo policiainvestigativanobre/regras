@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Operacional - Polícia Civil</title>
+    <style>
+        /* --- GERAL --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* --- BARRA LATERAL (NAVEGAÇÃO) --- */
+        #sidebar {
+            width: 260px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #111;
+            border-right: 1px solid #333;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        #sidebar h1 {
+            color: #fff;
+            font-size: 20px;
+            text-align: center;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        #sidebar ul {
+            list-style: none;
+        }
+        #sidebar ul li {
+            margin-bottom: 10px;
+        }
+        #sidebar ul li a {
+            display: block;
+            text-decoration: none;
+            color: #ccc;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        #sidebar ul li a:hover,
+        #sidebar ul li a.active {
+            background-color: #007bff;
+            color: #fff;
+        }
+        #sidebar ul .submenu {
+            margin-left: 20px;
+            font-size: 0.9em;
+        }
+
+        /* --- CONTEÚDO PRINCIPAL --- */
+        #main-content {
+            margin-left: 260px;
+            padding: 30px 40px;
+        }
+        section {
+            background-color: #242424;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid #333;
+        }
+        h2 {
+            font-size: 2.2em;
+            color: #fff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            font-size: 1.7em;
+            color: #0099ff;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        
+        /* --- BLOCO DE CARGO --- */
+        .cargo-bloco {
+            background-color: #2b2b2b;
+            border-radius: 5px;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 5px solid #007bff;
+        }
+        .cargo-bloco h3 {
+            margin-top: 0;
+        }
+
+        /* --- TABELAS --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: #fff;
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background-color: #2a2a2a;
+        }
+        
+        /* --- CLASSES DE DESTAQUE --- */
+        .foco {
+            font-style: italic;
+            color: #ccc;
+            border-left: 3px solid #555;
+            padding-left: 10px;
+            margin: 10px 0;
+        }
+        .obrigatorio {
+            color: #ffc107;
+            font-weight: bold;
+        }
+        .proibido {
+            color: #dc3545;
+            font-weight: bold;
+        }
+        .punicao {
+            background-color: #4d2a2f;
+            border: 1px solid #dc3545;
+            border-radius: 5px;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 10px; /* Ajustado para ficar mais próximo */
+            border-top: 1px solid #444;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav id="sidebar">
+        <h1>Manual Operacional<br>Polícia Civil</h1>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#punicoes">Código Disciplinar</a></li>
+            <li><a href="#metas">Sistema de Metas</a></li>
+            <li><a href="#hierarquia">Hierarquia e Funções</a></li>
+            <ul class="submenu">
+                <li><a href="#aluno">Aluno</a></li>
+                <li><a href="#agente">Agente</a></li>
+                <li><a href="#agente-especial">Agente Especial</a></li>
+                <li><a href="#perito">Perito</a></li>
+                <li><a href="#investigador">Investigador</a></li>
+                <li><a href="#inspetor">Inspetor</a></li>
+                <li><a href="#escrivao">Escrivão</a></li>
+                <li><a href="#diretor">Diretor</a></li>
+            </ul>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="inicio">
+            <h2>Bem-vindo ao Manual da Polícia Civil</h2>
+            <p>Este documento é a base de conduta, ética e procedimentos da nossa instituição. Ele não é apenas um conjunto de regras, mas um guia para a excelência.</p>
+            <p>O Comando espera que cada oficial, do Aluno ao Diretor, leia, entenda e incorpore estes valores em cada patrulha, cada abordagem e cada relatório. O seu dever é com a justiça, sua lealdade é com a instituição e sua honra é o seu distintivo.</p>
+            <p class="obrigatorio">O desconhecimento das regras aqui descritas não isenta o oficial da punição.</p>
+        </section>
+
+        <section id="punicoes">
+            <h2>Código Disciplinar e Punições</h2>
+            <p>Nosso sistema é baseado em 3 níveis de advertência. A "Punição de Vergonha" (Medida Administrativa) é aplicada para corrigir falhas processuais ou de conduta que não justificam exoneração, mas exigem correção pública.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nível da Falha</th>
+                        <th>Exemplos de Infrações</th>
+                        <th>Punição Padrão</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>LEVE</strong></td>
+                        <td>Uniforme incorreto, modular errado, viatura abandonada, desrespeito leve à hierarquia.</td>
+                        <td>Advertência Verbal (1ª Falha)<br>Multa de 20% do salário (2ª Falha)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MÉDIA</strong></td>
+                        <td>Abuso de poder leve (ex: apreender veículo sem motivo), falha processual (ex: prisão sem provas), insubordinação.</td>
+                        <td>Advertência Escrita + Multa de 50%<br>Rebaixamento de Cargo (Recorrente)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>GRAVE</strong></td>
+                        <td>Corrupção (Receber proprina, soltura de preso, prevaricação), abuso de poder grave, quebra de sigilo, agressão a civil/oficial, uso indevido de equipamento letal.</td>
+                        <td>Exoneração Imediata + Prisão.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Punições de Vergonha (Medidas Administrativas)</h3>
+            <p>São punições aplicadas pelo Comando (Inspetor ou superior) para corrigir vícios de conduta. O oficial fica "afastado" de sua função principal para "reaprender" o básico.</p>
+            <ul>
+                <li><strong>Mentoria de Patrulha:</strong> O oficial punido (ex: um Investigador) é forçado a voltar para a patrulha básica, uniformizado, atuando como Aluno sob supervisão de um Agente Especial por um período determinado.</li>
+                <li><strong>Serviço Administrativo:</strong> O oficial é retirado das ruas e obrigado a preencher relatórios de prisão e inquéritos de outros oficiais na delegacia.</li>
+                <li><strong>Treinamento Corretivo:</strong> O oficial é obrigado a realizar cursos de reciclagem (modular, abordagem, direitos civis) ministrados pelo Diretor.</li>
+            </ul>
+        </section>
+
+        <section id="metas">
+            <h2>Sistema de Metas (Semanal)</h2>
+            <p>Metas são o mínimo esperado de um oficial. O não cumprimento recorrente das metas resultará em advertência por inoperância.</p>
+            
+            <h3>Nível 1: Patrulha (Aluno, Agente, Ag. Especial)</h3>
+            <ul>
+                <li><strong>Meta de Prisão:</strong> 10 prisões registradas (individuais ou em equipe) por semana.</li>
+                <li><strong>Meta de Recrutamento:</strong> 5 recrutamento válido (candidato aprovado) por semana.</li>
+            </ul>
+
+            <h3>Nível 2: Investigação (Perito, Investigador)</h3>
+            <ul>
+                <li><strong>Meta (Perito):</strong> 15 laudos periciais concluídos por semana.</li>
+                <li><strong>Meta (Investigador):</strong> 10 operações (ex: OLX) bem-sucedidas ou 5 inquérito de facção concluído por semana.</li>
+                <li><strong>Meta de Recrutamento:</strong> 5 recrutamentos válidos (candidato aprovado) por semana (Investigadores).</li>
+            </ul>
+
+            <h3>Nível 3: Comando (Inspetor, Escrivão, Diretor)</h3>
+            <ul>
+                <li><strong>Meta de Recrutamento (Geral):</strong> O Comando é responsável pela meta GERAL da corporação, garantindo 50 novos recrutas aprovados por semana.</li>
+                <li><strong>Meta de Gestão:</strong> 100% de atividade nas subdivisões. 100% dos relatórios auditados.</li>
+            </ul>
+        </section>
+
+
+        <section id="hierarquia">
+            <h2>Hierarquia e Funções</h2>
+
+            <div class="cargo-bloco" id="aluno">
+                <h3>Aluno</h3>
+                <p class="foco">Fazer patrulha e encaminhar para prisão pessoas que estão no ilegal.</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li><span class="proibido">PROIBIDO</span> patrulhar sozinho (exceto em casos de QG em alerta máximo).</li>
+                    <li><span class="proibido">PROIBIDO</span> patrulhar Aluno com Aluno. Deve obrigatoriamente estar acompanhado por um Agente ou superior.</li>
+                    <li>O Aluno não "prende"; ele "detém". A prisão só é validada e registrada por seu mentor (Agente+).</li>
+                    <li>Deve aprender e usar a modulação padrão da polícia (Q-Code).</li>
+                </ul>
+            </div>
+
+            <div class="cargo-bloco" id="agente">
+                <h3>Agente</h3>
+                <p class="foco">Fazer patrulha, encaminhar prisões e ser o mentor do Aluno na patrulha.</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li><span class="obrigatorio">OBRIGATÓRIO</span> saber modular perfeitamente. Modular errado em patrulha resulta em advertência.</li>
+                    <li>É o responsável legal e tático pelo seu Aluno. A falha do Aluno é falha do Agente.</li>
+                    <li>Responsável por validar e registrar as prisões efetuadas pela sua dupla.</li>
+                </ul>
+            </div>
+
+            <div class="cargo-bloco" id="agente-especial">
+                <h3>Agente Especial</h3>
+                <p class="foco">O especialista das patrulhas, o "Capitão da Barca". Lidera a equipe de patrulha e não pode ter falhas processuais.</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li>É o QRA (líder) da patrulha quando na rua. Define as rotas, abordagens e táticas da equipe.</li>
+                    <li><span class="obrigatorio">NÃO PODE TER FALHA.</span> Uma prisão mal executada (sem provas, sem flagrante, abuso) por um Agente Especial é considerada falha Média.</li>
+                    <li>Responsável por aplicar correções táticas imediatas (em rádio ou pessoalmente) a Agentes e Alunos.</li>
+                </ul>
+            </div>
+
+            <div class="cargo-bloco" id="perito">
+                <h3>Perito</h3>
+                <p class="foco">Fazer perícias na cidade de corpos mortos (homicídios) e veículos abandonados (provas de crime).</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li>Atua com neutralidade. O Perito não "acusa", ele "aponta fatos".</li>
+                    <li>O laudo pericial é a prova técnica. Deve ser 100% preciso.</li>
+                    <li><span class="proibido">PROIBIDO</span> vazar informações de laudos. É considerado falha Grave (quebra de sigilo).</li>
+                </ul>
+            </div>
+
+            <div class="cargo-bloco" id="investigador">
+                <h3>Investigador (D.I.P.)</h3>
+                <p class="foco">Responsável pelas investigações de facções (Inquéritos) e especialista em operações de flagrante (ex: OLX).</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li>Atua primariamente à paisana (sem farda).</li>
+                    <li><span class="obrigatorio">SIGILO ABSOLUTO.</span> O Investigador não pode revelar sua identidade ou o status de suas investigações a ninguém fora do D.I.P. ou Comando.</li>
+                    <li>Deve preencher Inquéritos detalhados, ligando provas (perícias, fotos, escutas) aos suspeitos.</li>
+                </ul>
+                <div class="punicao">
+                    <strong>Punição de Vergonha (Específica):</strong> Se um Investigador for pego (morto ou rendido) em uma operação OLX, ou em Investigação por falha própria de estratégia, será afastado por 1 semana. Durante esse período, será rebaixado temporariamente a Agente e obrigado a fazer "Mentoria de Patrulha" (patrulhar uniformizado ensinando Alunos), como forma de "reaprender o básico".
+                </div>
+            </div>
+
+            <div class="cargo-bloco" id="inspetor">
+                <h3>Inspetor</h3>
+                <p class="foco">O "Controle de Qualidade". Verifica os inquéritos do Investigador e audita as prisões da patrulha para garantir que não haja falhas ou abusos.</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li>É o primeiro nível do Comando. Tem autoridade para auditar e corrigir qualquer oficial abaixo de seu cargo.</li>
+                    <li><span class="obrigatorio">NÃO PODE DEIXAR TER FALHAS.</span> Se um Inquérito ou Prisão auditado pelo Inspetor for considerado inválido (ex: por um juiz), a falha é do Inspetor.</li>
+                    <li>Deve monitorar ativamente as prisões em andamento para coibir abusos de poder antes que aconteçam.</li>
+                </ul>
+            </div>
+
+            <div class="cargo-bloco" id="escrivao">
+                <h3>Escrivão</h3>
+                <p class="foco">Parte da alta gestão (Comando). Responsável pela papelada final, assinatura de inquéritos (após revisão do Inspetor) e realização de porte de armas.</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li>Gerencia todo o banco de dados da polícia (registros de prisão, inquéritos arquivados, lista de procurados).</li>
+                    <li>Responsável pelo processo de concessão de Porte de Arma para civis, seguindo as diretrizes do Comando.</li>
+                    <li>A assinatura do Escrivão finaliza um processo. Ele é o "cartório" da polícia.</li>
+                </ul>
+            </div>
+
+            <div class="cargo-bloco" id="diretor">
+                <h3>Diretor</h3>
+                <p class="foco">Líder da corporação. Aplica cursos, comanda subdivisões e garante a excelência em comunicação e operação.</p>
+                <h4>Regras e Obrigações:</h4>
+                <ul>
+                    <li>Gestor de Pessoas: Responsável por todas as promoções, exonerações e punições Graves.</li>
+                    <li><span class="obrigatorio">EXCELÊNCIA EM COMUNICAÇÃO:</span> Deve ministrar cursos de formação (Academia de Polícia) para novos Alunos.</li>
+                    <li><span class="obrigatorio">NADA PODE TER NADA PARADO:</span> O Diretor deve garantir que todas as subdivisões (Patrulha, D.I.P., Perícia) estejam ativas e cumprindo metas. A inoperância de um setor é falha direta do Diretor.</li>
+                    <li>Representa a Polícia Civil perante o Governo e outras organizações.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>&copy; COMANDO JIM GORDON - 2025. Todos os direitos reservados.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
